@@ -1,0 +1,62 @@
+/*---------------- Payment ----------------*/
+
+.payment-warning {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  margin-bottom: 1.5rem;
+  padding: 0.85rem 1rem;
+
+  color: #ffb020;
+
+  background: rgba(255, 176, 32, 0.08);
+
+  border: 1px solid rgba(255, 176, 32, 0.25);
+  border-radius: 12px;
+
+  font-size: 0.9rem;
+}
+
+.card-input {
+  position: relative;
+}
+
+.card-input svg {
+  position: absolute;
+
+  top: 50%;
+  right: 1rem;
+
+  transform: translateY(-50%);
+
+  color: var(--color-text-muted);
+}
+
+.card-input input {
+  padding-right: 3rem;
+}
+
+.payment-row {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 1rem;
+}
+
+.payment-security {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  margin-top: 1rem;
+
+  color: var(--color-success);
+
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  .payment-row {
+    grid-template-columns: 1fr;
+  }
+}

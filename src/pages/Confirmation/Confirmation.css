@@ -1,0 +1,226 @@
+/*---------------- Confirmation ----------------*/
+
+.confirmation-page {
+  padding: 4rem 0 6rem;
+  background: var(--color-bg);
+}
+
+.confirmation-container {
+  max-width: 720px;
+}
+
+.confirmation-card,
+.survey-card {
+  padding: 2.25rem;
+
+  background: var(--color-surface);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 22px;
+}
+
+.confirmation-card {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-color: rgba(46, 204, 113, 0.18);
+}
+
+.confirmation-icon {
+  width: 96px;
+  height: 96px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 1.5rem;
+
+  background: var(--color-success);
+  color: white;
+
+  border-radius: 50%;
+
+  box-shadow: 0 0 35px rgba(46, 204, 113, 0.35);
+}
+
+.confirmation-card h1 {
+  margin-bottom: 0.8rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.confirmation-card p {
+  max-width: 520px;
+  margin: 0 auto 1.5rem;
+
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.confirmation-order {
+  display: inline-block;
+
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+
+  background: rgba(108, 92, 231, 0.16);
+  border: 1px solid rgba(108, 92, 231, 0.28);
+  border-radius: 999px;
+
+  color: var(--color-text-muted);
+
+  font-size: 0.9rem;
+}
+
+.confirmation-order strong {
+  color: var(--color-primary);
+}
+
+.confirmation-info {
+  margin: 0 auto 1.75rem;
+  padding: 1rem;
+
+  max-width: 560px;
+
+  background: rgba(0, 209, 255, 0.08);
+  border: 1px solid rgba(0, 209, 255, 0.18);
+  border-radius: 14px;
+
+  color: var(--color-secondary);
+
+  font-size: 0.9rem;
+}
+
+/*---------------- Survey ----------------*/
+
+.survey-card h2 {
+  margin-bottom: 1.75rem;
+  font-size: 1.45rem;
+}
+
+.survey-group {
+  margin-bottom: 1.6rem;
+}
+
+.survey-group label {
+  display: block;
+
+  margin-bottom: 0.75rem;
+
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.survey-group label span {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+.survey-stars {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.survey-stars button {
+  padding: 0;
+
+  background: none;
+  border: none;
+
+  color: rgba(255, 255, 255, 0.18);
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s,
+    transform 0.2s;
+}
+
+.survey-stars button:hover,
+.survey-stars button.active {
+  color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.survey-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.survey-options button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+
+  padding: 0.65rem 1rem;
+
+  background: var(--color-bg-soft);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+
+  color: var(--color-text-muted);
+
+  font: inherit;
+  cursor: pointer;
+
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.survey-options button:hover,
+.survey-options button.active {
+  background: rgba(108, 92, 231, 0.18);
+  border-color: rgba(108, 92, 231, 0.45);
+  color: var(--color-text);
+}
+
+.survey-group textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+
+  padding: 1rem;
+
+  background: var(--color-bg-soft);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+
+  color: var(--color-text);
+  font: inherit;
+  outline: none;
+}
+
+.survey-group textarea:focus {
+  border-color: rgba(108, 92, 231, 0.65);
+}
+
+.survey-group textarea::placeholder {
+  color: rgba(170, 179, 197, 0.6);
+}
+
+.survey-card .button {
+  width: 100%;
+}
+
+.survey-card .button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.survey-hint {
+  margin-top: 1rem;
+  text-align: center;
+
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+/*---------------- Responsive ----------------*/
+
+@media (max-width: 600px) {
+  .confirmation-card,
+  .survey-card {
+    padding: 1.5rem;
+  }
+}

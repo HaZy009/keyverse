@@ -1,0 +1,99 @@
+.filter-sidebar {
+  position: sticky;
+  top: 100px;
+
+  align-self: flex-start;
+
+  width: 230px;
+  min-width: 230px;
+
+  padding: 1.25rem;
+
+  background: rgba(21, 27, 46, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+}
+
+.filter-sidebar__title {
+  margin-bottom: 1.5rem;
+
+  color: var(--color-primary);
+
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.filter-group {
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.filter-group:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+
+  border-bottom: none;
+}
+
+.filter-group__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 0.9rem;
+}
+
+.filter-group__header h3 {
+  color: var(--color-text);
+
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.filter-group__header svg {
+  color: var(--color-text-muted);
+}
+
+.filter-group__options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+
+  color: var(--color-text-muted);
+
+  font-size: 0.85rem;
+
+  cursor: pointer;
+}
+
+.filter-option:hover {
+  color: var(--color-text);
+}
+
+.filter-option input {
+  width: 14px;
+  height: 14px;
+
+  accent-color: var(--color-primary);
+
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .filter-sidebar {
+    position: static;
+
+    width: 100%;
+    min-width: 0;
+  }
+}

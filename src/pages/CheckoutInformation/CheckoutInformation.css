@@ -1,0 +1,150 @@
+/*---------------- Checkout Information ----------------*/
+
+.checkout-page {
+  min-height: 70vh;
+  padding: 3rem 0 5rem;
+  background: var(--color-bg);
+}
+
+.checkout-container {
+  max-width: 1100px;
+}
+
+.checkout-container h1 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 2rem;
+  align-items: start;
+}
+
+.checkout-card,
+.checkout-summary {
+  background: var(--color-surface);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+}
+
+.checkout-card {
+  padding: 2rem;
+}
+
+.checkout-card h2,
+.checkout-summary h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.35rem;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.checkout-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.checkout-form input {
+  width: 100%;
+  padding: 0.95rem 1rem;
+
+  background: var(--color-bg-soft);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+
+  color: var(--color-text);
+  font: inherit;
+  outline: none;
+}
+
+.checkout-form input:focus {
+  border-color: rgba(108, 92, 231, 0.65);
+}
+
+.checkout-form input::placeholder {
+  color: rgba(170, 179, 197, 0.6);
+}
+
+.checkout-actions {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 1rem;
+
+  margin-top: 2rem;
+}
+
+.checkout-actions .button {
+  width: 100%;
+}
+
+/*---------------- Summary ----------------*/
+
+.checkout-summary {
+  padding: 1.5rem;
+}
+
+.checkout-summary__item,
+.checkout-summary__rows div,
+.checkout-summary__total {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.checkout-summary__item {
+  margin-bottom: 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.checkout-summary__item strong {
+  color: var(--color-text);
+}
+
+.checkout-summary__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  color: var(--color-text-muted);
+}
+
+.checkout-summary__total {
+  margin-top: 1rem;
+}
+
+.checkout-summary__total strong {
+  color: var(--color-primary);
+}
+
+/*---------------- Responsive ----------------*/
+
+@media (max-width: 900px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .checkout-card {
+    padding: 1.25rem;
+  }
+
+  .checkout-actions {
+    grid-template-columns: 1fr;
+  }
+}
